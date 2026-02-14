@@ -1,0 +1,5 @@
+aiogram==3.4.1
+feedparser==6.0.11
+aiohttp==3.9.3
+python-dotenv==1.0.1
+apscheduler==3.10.4

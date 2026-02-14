@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  frontend-news-bot:
+    build: .
+    container_name: frontend-news-bot
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
